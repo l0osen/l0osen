@@ -5,11 +5,4 @@
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ybh47lxs62vy6ejotrsm3tpdrq&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
   </a>
-</p> ```yaml
-- "You tell me that you love me and yet, darl, I know the truth"
-- "Nobody truly loves me once they see what I can do"
-- "The parasite unveiling"
-- "And my vessel’s falling loose"
-  [
-    - "Self-Taught Artist",
-    - "Fictkin of Facty FactAttackAdventures and X from BFDI/TPOT/BFB."
+</p>  
